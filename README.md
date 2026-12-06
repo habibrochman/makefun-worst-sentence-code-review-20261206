@@ -15,3 +15,9 @@ Mock Judge: 96/100 (see the run log in the goal workspace). Deterministic:
 two runs produce byte-identical output.
 
 Built with [make.fun](https://make.fun) — referral code `makefun-ruby-velvet-costume`.
+
+## Notes
+
+Run `python3 main.py` from the repository root; it takes no arguments and needs no network access.
+It writes exactly one line to `/output/entry.txt` and leaves stdout empty.
+Running it twice yields the same bytes both times, so the result is reproducible.
